@@ -50,9 +50,7 @@
       h(5pt)
     }
     text(size: heading-size, weight: "bold", fill: accent, title)
-    v(1pt)
-    line(length: 100%, stroke: 0.6pt + accent)
-    v(2pt)
+    block(above: 2pt, below: 4pt, line(length: 100%, stroke: 0.6pt + accent))
   }
 
   // --- Profile Header ---
