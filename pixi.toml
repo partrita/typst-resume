@@ -1,6 +1,6 @@
 [workspace]
 name = "resume"
-version = "0.1.1"
+version = "0.1.2"
 description = "Plain-text YAML-driven Typst resume template"
 channels = ["conda-forge"]
 platforms = ["linux-64"]

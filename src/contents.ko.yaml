@@ -1,5 +1,5 @@
 profile:
-  name: "김알렉스 (Alex Kim)"
+  name: "김알렉스"
   title: "신뢰할 수 있는 개발자 도구, 분산 시스템, 데이터 파이프라인을 만드는 소프트웨어 엔지니어"
   profile_image: "/src/assets/portrait.png"
   email: "alex.kim@example.com"
@@ -92,12 +92,12 @@ other_experience:
     description: "Pixi와 GitHub Actions를 활용한 결정적 빌드 환경 구축 발표 (2024)"
 
 references:
-  - name: "박미나 박사 (Dr. Mina Park)"
+  - name: "박미나 박사"
     role: "Staff Engineer, Example Corp"
     contact: "mina.park@example.com"
-  - name: "이데이비드 교수 (Prof. David Lee)"
+  - name: "이데이비드 교수"
     role: "지도교수, Example Institute of Technology"
     contact: "david.lee@example.edu"
-  - name: "최준호 (Joonho Choi)"
+  - name: "최준호"
     role: "Engineering Manager, Sample Studio"
     contact: "joonho.choi@example.com"
