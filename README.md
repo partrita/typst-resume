@@ -18,11 +18,9 @@ A plain-text YAML-driven resume template built with [Typst](https://typst.app/).
 
 ```bash
 # Using pixi
+pixi install
 pixi run build
 
-# Or using typst directly (English / Korean)
-typst compile --root . --font-path src/fonts --input data=/src/contents.en.yaml src/main.typ resume-en.pdf
-typst compile --root . --font-path src/fonts --input data=/src/contents.ko.yaml src/main.typ resume-ko.pdf
 ```
 
 To list available bundled font family names:
