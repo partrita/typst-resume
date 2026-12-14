@@ -1,0 +1,48 @@
+# Visual configuration for the resume template.
+# Fonts must match family names available in src/fonts/ (run: pixi run typst fonts --font-path src/fonts).
+# Hex colors MUST be quoted (e.g., "#1a1a1a") so YAML does not treat # as a comment.
+
+font:
+    family: "Pretendard"
+    icon_solid: "Font Awesome 6 Free Solid"
+    icon_brands: "Font Awesome 6 Brands"
+    size: "9.5pt"
+    name_size: "20pt"
+    heading_size: "11pt"
+    line_spacing: "0.6em"
+
+# Active color theme (Default: Nord Light)
+colors:
+    primary: "#2e3440"
+    accent: "#3b4252"
+    muted: "#434c5e"
+    background: "#ffffff"
+
+# Popular Theme Presets (uncomment one block to use)
+# GitHub Light
+# colors:
+#     primary: "#1f2328"
+#     accent: "#0969da"
+#     muted: "#656d76"
+#     background: "#ffffff"
+
+# Solarized Light
+# colors:
+#   primary: "#073642"
+#   accent: "#268bd2"
+#   muted: "#586e75"
+#   background: "#fdf6e3"
+
+# Catppuccin Latte
+# colors:
+#   primary: "#4c4f69"
+#   accent: "#1e66f5"
+#   muted: "#6c6f85"
+#   background: "#eff1f5"
+
+# Gruvbox Light
+# colors:
+#   primary: "#3c3836"
+#   accent: "#076678"
+#   muted: "#665c54"
+#   background: "#fbf1c7"

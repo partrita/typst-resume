@@ -1,0 +1,103 @@
+profile:
+  name: "Alex Kim"
+  title: "Software Engineer building reliable developer tools, distributed systems, and data pipelines."
+  profile_image: "/src/assets/portrait.png"
+  email: "alex.kim@example.com"
+  phone: "+1 (555) 010-1234"
+  location: "Seoul, Republic of Korea"
+  links:
+    - label: "github.com/example"
+      url: "https://github.com/example"
+    - label: "linkedin.com/in/example"
+      url: "https://linkedin.com/in/example"
+    - label: "alexkim.example.dev"
+      url: "https://alexkim.example.dev"
+
+summary: "Software engineer with 5+ years of experience designing clean architectures, automated CI/CD workflows, and maintainable backend systems. Passionate about developer ergonomics, reproducible builds, and turning complex data into clear, actionable interfaces."
+
+experience:
+  - role: "Senior Software Engineer"
+    company: "Example Corp"
+    period: "2023 - Present"
+    location: "Seoul"
+    items:
+      - "Designed and maintained automated data pipelines processing 10M+ daily events with zero downtime."
+      - "Built internal CLI tools in Rust that reduced local environment setup time from 45 minutes to 3 minutes."
+      - "Led migration of legacy monolith services to containerized microservices with automated canary deployments."
+      - "Mentored four junior engineers through weekly architecture reviews and pair-programming sessions."
+  - role: "Software Engineer"
+    company: "Sample Studio"
+    period: "2021 - 2023"
+    location: "Seoul"
+    items:
+      - "Developed REST and gRPC APIs in Python and Rust serving 50K+ daily active users."
+      - "Built interactive visualization dashboards for internal analytics and experiment tracking."
+      - "Reduced database query latency by 40% through index optimization and read-replica routing."
+  - role: "Software Engineering Intern"
+    company: "Proto Labs"
+    period: "2020 - 2021"
+    location: "Seongnam"
+    items:
+      - "Implemented automated regression test suites and GitHub Actions CI pipelines."
+      - "Contributed to open-source documentation and internal developer onboarding guides."
+
+education:
+  - degree: "M.S. in Computer Science"
+    school: "Example Institute of Technology"
+    period: "2019 - 2021"
+    items:
+      - "Thesis on reproducible build systems and deterministic dependency resolution."
+      - "Teaching Assistant for Operating Systems and Distributed Systems."
+  - degree: "B.S. in Computer Science"
+    school: "Example University"
+    period: "2015 - 2019"
+    items:
+      - "Graduated with honors; focused on systems programming and software engineering."
+
+skills:
+  - category: "Languages"
+    items:
+      - "Python"
+      - "Rust"
+      - "TypeScript"
+      - "Go"
+      - "SQL"
+  - category: "Infrastructure & CI"
+    items:
+      - "Docker"
+      - "Kubernetes"
+      - "GitHub Actions"
+      - "Terraform"
+      - "Linux"
+  - category: "Tools & Frameworks"
+    items:
+      - "Typst"
+      - "Pixi"
+      - "FastAPI"
+      - "PostgreSQL"
+      - "Redis"
+
+languages:
+  - name: "Korean"
+    level: "Native"
+  - name: "English"
+    level: "Professional"
+  - name: "Japanese"
+    level: "Conversational"
+
+other_experience:
+  - title: "Open Source Maintainer"
+    description: "Maintainer of a YAML-driven Typst resume template and CLI build utilities."
+  - title: "Tech Meetup Speaker"
+    description: "Presented on deterministic builds with Pixi and GitHub Actions (2024)."
+
+references:
+  - name: "Dr. Mina Park"
+    role: "Staff Engineer, Example Corp"
+    contact: "mina.park@example.com"
+  - name: "Prof. David Lee"
+    role: "Advisor, Example Institute of Technology"
+    contact: "david.lee@example.edu"
+  - name: "Joonho Choi"
+    role: "Engineering Manager, Sample Studio"
+    contact: "joonho.choi@example.com"
