@@ -36,7 +36,7 @@ jobs:
             name="$(basename "${f%.yaml}")"
             out="dist/${name}.pdf"
             echo "Compiling $f -> $out"
-            typst compile --root . --font-path src/fonts \
+            typst compile --root . --font-path src/fonts --ignore-system-fonts \
               --input data="/$f" \
               src/main.typ "$out"
           done
