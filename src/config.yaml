@@ -1,49 +1,65 @@
-# Visual configuration for the resume template.
-# Fonts must match family names available in src/fonts/ (run: pixi run typst fonts --font-path src/fonts).
-# Hex colors MUST be quoted (e.g., "#1a1a1a") so YAML does not treat # as a comment.
+# ==============================================================================
+# Resume Visual Configuration
+# ==============================================================================
+# - Fonts must match family names available in src/fonts/.
+#   Run `pixi run typst fonts --font-path src/fonts --ignore-system-fonts` to list them.
+# - Hex colors MUST be quoted (e.g., "#2e3440") so YAML does not treat `#` as a comment.
 
+# ------------------------------------------------------------------------------
+# Typography & Icons
+# ------------------------------------------------------------------------------
 font:
-    family: "Pretendard"
-    icon: "phosphor" # Options: "phosphor", "fontawesome", "tabler", "material"
-    size: "9.5pt"
-    name_size: "20pt"
-    heading_size: "11pt"
-    line_spacing: "0.6em"
+  family: "Pretendard"
+  icon: "phosphor"       # Options: "phosphor", "fontawesome", "tabler", "material"
+  size: "9.5pt"          # Base body text size
+  name_size: "20pt"      # Header name size
+  heading_size: "11pt"   # Section heading size
 
+# ------------------------------------------------------------------------------
+# Profile Image
+# ------------------------------------------------------------------------------
 show_profile_image: true
+profile_image_shape: "circle"  # Options: "circle", "rectangle"
 
-# Active color theme
+# ------------------------------------------------------------------------------
+# Color Theme (Nord)
+# ------------------------------------------------------------------------------
+# Uncomment one of the accent presets below or set your own quoted hex color.
 colors:
-    primary: "#2e3440"
-    accent: "#3b4252"
-    muted: "#434c5e"
-    background: "#ffffff"
+  primary: "#2e3440"     # Main text & headings
+  accent: "#5e81ac"      # Nord Frost Blue (default)
+  # accent: "#bf616a"    # Nord Aurora Red
+  # accent: "#d08770"    # Nord Aurora Orange
+  # accent: "#a3be8c"    # Nord Aurora Green
+  # accent: "#b48ead"    # Nord Aurora Purple
+  # accent: "#8fbcbb"    # Nord Frost Teal
+  muted: "#434c5e"       # Secondary text, dates, and divider base
+  background: "#ffffff"  # Page background
 
-# Popular Theme Presets (uncomment one block to use)
-# GitHub Light
-# colors:
-#     primary: "#1f2328"
-#     accent: "#0969da"
-#     muted: "#656d76"
-#     background: "#ffffff"
+# ------------------------------------------------------------------------------
+# Divider Lines
+# ------------------------------------------------------------------------------
+# Dash options: "solid", "dashed", "dotted", "densely-dashed", "loosely-dashed",
+#               "densely-dotted", "loosely-dotted", "dash-dotted"
+lines:
+  horizontal_dash: "solid"
+  horizontal_thickness: "0.5pt"
+  vertical_dash: "dotted"
+  vertical_thickness: "0.8pt"
 
-# Solarized Light
-# colors:
-#   primary: "#073642"
-#   accent: "#268bd2"
-#   muted: "#586e75"
-#   background: "#fdf6e3"
-
-# Catppuccin Latte
-# colors:
-#   primary: "#4c4f69"
-#   accent: "#1e66f5"
-#   muted: "#6c6f85"
-#   background: "#eff1f5"
-
-# Gruvbox Light
-# colors:
-#   primary: "#3c3836"
-#   accent: "#076678"
-#   muted: "#665c54"
-#   background: "#fbf1c7"
+# ------------------------------------------------------------------------------
+# Two-Column Layout
+# ------------------------------------------------------------------------------
+# Available sections:
+#   "experience", "education", "other_experience", "skills", "languages", "references"
+layout:
+  left_width: "70%"
+  right_width: "30%"
+  left:
+    - "experience"
+    - "education"
+    - "other_experience"
+  right:
+    - "skills"
+    - "languages"
+    - "references"

@@ -16,11 +16,13 @@ A plain-text YAML-driven resume template built with [Typst](https://typst.app/).
 
 1. Fork this repository on GitHub.
 2. Edit your resume content in `src/contents.yaml` (plain text only, no markup).
-3. Replace your portrait at `src/assets/portrait.png` (or set `show_profile_image: false` in `src/config.yaml`).
-4. Customize fonts, icons, and colors in `src/config.yaml`:
+3. Replace your portrait at `src/assets/portrait.png` (or set `show_profile_image: false` in `src/config.yaml`), and choose `profile_image_shape` (`"circle"` or `"rectangle"`).
+4. Customize fonts, icons, colors, divider lines, and layout in `src/config.yaml`:
    - `font.family`: `"Pretendard"` (or any font in `src/fonts/`).
    - `font.icon`: `"phosphor"`, `"fontawesome"`, `"tabler"`, or `"material"`.
-   - `colors`: uncomment a light-theme preset or set your own quoted hex colors (e.g., `"#2e3440"`).
+   - `colors`: Nord color theme with selectable `accent` presets (default `"#5e81ac"`) or your own quoted hex colors.
+   - `lines`: `horizontal_dash` and `vertical_dash` (`"solid"`, `"dashed"`, `"dotted"`, `"dash-dotted"`, etc.).
+   - `layout`: `left_width` / `right_width` (default `"71%"` / `"29%"`) and `left` / `right` section order.
 
 ### 2. Compile Locally (with [pixi](https://pixi.sh/) or Typst `0.12.0+`)
 

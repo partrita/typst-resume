@@ -15,12 +15,14 @@
 ### 1. 포크 및 커스터마이징
 
 1. GitHub에서 **이 리포지토리를 포크(Fork)**합니다.
-2. `src/contents.en.yaml`, `src/contents.ko.yaml`에 **이력서 내용을 작성**합니다 (마크업 없는 순수 텍스트만 사용).
-3. `src/assets/portrait.png`의 **프로필 사진을 교체**합니다 (사진을 숨기려면 `src/config.yaml`에서 `show_profile_image: false`로 설정).
-4. `src/config.yaml`에서 **폰트, 아이콘, 색상을 설정**합니다:
+2. `src/contents.yaml`(영문), `src/contents.ko.yaml`(한국어)에 **이력서 내용을 작성**합니다 (마크업 없는 순수 텍스트만 사용).
+3. `src/assets/portrait.png`의 **프로필 사진을 교체**합니다 (사진을 숨기려면 `show_profile_image: false`, 모양은 `profile_image_shape`에서 `"circle"` 또는 `"rectangle"` 선택).
+4. `src/config.yaml`에서 **폰트, 아이콘, 색상, 구분선, 레이아웃을 설정**합니다:
    - `font.family`: `"Pretendard"` (또는 `src/fonts/`에 포함된 폰트 패밀리명).
    - `font.icon`: `"phosphor"`, `"fontawesome"`, `"tabler"`, `"material"` 중 선택.
-   - `colors`: 라이트 테마 프리셋 주석을 해제하거나 **따옴표로 감싼** hex 색상(예: `"#2e3440"`)을 직접 입력합니다.
+   - `colors`: Nord 컬러 테마 기반이며, 주석 처리된 `accent` 색상 중 선택하거나 따옴표로 감싼 hex 색상을 직접 입력합니다.
+   - `lines`: `horizontal_dash`와 `vertical_dash`로 수평선/수직선 스타일(`"solid"`, `"dashed"`, `"dotted"`, `"dash-dotted"` 등) 지정.
+   - `layout`: `left_width` / `right_width`(기본 `"71%"` / `"29%"`)로 좌우 패널 비율을 조절하고, `left` / `right` 목록으로 섹션 위치와 순서를 변경합니다.
 
 ### 2. 로컬 컴파일 ([pixi](https://pixi.sh/) 또는 Typst `0.12.0+` 필요)
 
@@ -29,7 +31,7 @@
 pixi run build
 
 # typst 직접 실행 시 (영문 / 한국어)
-typst compile --root . --font-path src/fonts --ignore-system-fonts --input data=/src/contents.en.yaml src/main.typ resume-en.pdf
+typst compile --root . --font-path src/fonts --ignore-system-fonts --input data=/src/contents.yaml src/main.typ resume-en.pdf
 typst compile --root . --font-path src/fonts --ignore-system-fonts --input data=/src/contents.ko.yaml src/main.typ resume-ko.pdf
 ```
 
