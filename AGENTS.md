@@ -7,10 +7,12 @@ Plain-text YAML-driven resume template built with Typst and managed with Pixi.
 ## Project Structure
 
 - `src/main.typ`: Typst entrypoint; loads `/src/config.yaml` and `sys.inputs.at("data", default: "/src/contents.en.yaml")`.
-- `src/template.typ`: Two-column resume layout (`71%` left pane, `29%` right pane) with Font Awesome 6 icons and optional circular portrait.
-- `src/config.yaml`: Font families (`Pretendard`, `Font Awesome 6 Free Solid`, `Font Awesome 6 Brands`) and quoted hex color theme presets.
-- `src/contents.en.yaml`, `src/contents.ko.yaml`: Plain-text, markup-free resume content files.
-- `src/fonts/`: Bundled font files (`PretendardVariable.ttf`, `Font Awesome 6 *.otf`).
+- `src/template.typ`: Minimal two-column resume layout (`71%` left pane, `29%` right pane with thin left border and no background fill), Font Awesome 6 icons, circular portrait, and `Last updated` / page-number footer.
+  - Left pane: `Experience`, `Education`, `References` (each item wrapped in `block(breakable: false)`, headings in `block(sticky: true)`, bullets via `list.item` for hanging indentation).
+  - Right pane: `Skills`, `Languages`, `Other Experience`.
+- `src/config.yaml`: Single unified `font.family` (`Pretendard`), Font Awesome 6 icon fonts, typography sizes/spacing, and quoted hex color theme presets.
+- `src/contents.en.yaml`, `src/contents.ko.yaml`: Plain-text, markup-free resume content files (no `Summary` section rendered).
+- `src/fonts/`: Bundled static font files (`Pretendard-{Regular,Medium,Bold}.otf`, `Font Awesome 6 *.otf`).
 - `src/assets/`: Portrait image (`portrait.png`) and README preview (`demo.png`).
 - `.github/workflows/release.yml`: Dry-run compile on `main` push/PR; compiles `src/contents.*.yaml` and attaches PDFs to GitHub Releases on `v*` tags.
 

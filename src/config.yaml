@@ -4,14 +4,15 @@
 
 font:
     family: "Pretendard"
-    icon_solid: "Font Awesome 6 Free Solid"
-    icon_brands: "Font Awesome 6 Brands"
+    icon: "phosphor" # Options: "phosphor", "fontawesome", "tabler", "material"
     size: "9.5pt"
     name_size: "20pt"
     heading_size: "11pt"
     line_spacing: "0.6em"
 
-# Active color theme (Default: Nord Light)
+show_profile_image: true
+
+# Active color theme
 colors:
     primary: "#2e3440"
     accent: "#3b4252"
