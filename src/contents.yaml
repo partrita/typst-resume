@@ -42,6 +42,11 @@ experience:
       - "Contributed to open-source documentation and internal developer onboarding guides."
 
 education:
+  - degree: "Ph.D. in Biochemistry"
+    school: "Example Institute of Technology"
+    period: "2021 - 2025"
+    items:
+      - "Dissertation on automated build verification and reproducible document pipelines."
   - degree: "M.S. in Computer Science"
     school: "Example Institute of Technology"
     period: "2019 - 2021"

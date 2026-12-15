@@ -42,6 +42,11 @@ experience:
       - "오픈소스 문서화 및 신규 입사자 온보딩 가이드 개선에 기여했습니다."
 
 education:
+  - degree: "생화학 박사"
+    school: "Example Institute of Technology"
+    period: "2021 - 2025"
+    items:
+      - "자동화된 빌드 검증 및 재현 가능한 문서 파이프라인에 관한 박사 논문 작성"
   - degree: "컴퓨터공학 석사"
     school: "Example Institute of Technology"
     period: "2019 - 2021"

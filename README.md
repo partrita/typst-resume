@@ -1,23 +1,30 @@
 # Resume (Typst + YAML)
 
+English | [한국어](README.ko.md)
+
 [![Build and Release Resume](https://github.com/partrita/resume/actions/workflows/release.yml/badge.svg)](https://github.com/partrita/resume/actions/workflows/release.yml)
 [![Latest Release](https://img.shields.io/github/v/release/partrita/resume)](https://github.com/partrita/resume/releases/latest)
 [![Typst](https://img.shields.io/badge/Typst-0.12.0-239dad?logo=typst)](https://typst.app/)
 
-A plain-text YAML-driven resume template built with [Typst](https://typst.app/). Edit your Korean and English content in separate YAML files, customize fonts and colors in `config.yaml`, and let GitHub Actions compile and publish PDFs on version tags.
+A plain-text YAML-driven resume template built with [Typst](https://typst.app/). Edit your content in separate YAML files, customize fonts and colors in `config.yaml`, and let GitHub Actions compile and publish PDFs on version tags.
 
 ![Resume Preview](src/assets/demo.png)
 
 ## Quick Start
 
-1. Edit your resume content in `src/` (e.g., `src/contents.en.yaml`, `src/contents.ko.yaml`; plain text only, no markup).
-2. Customize fonts and colors in `src/config.yaml`:
-   - Fonts must match family names in `src/fonts/` (e.g., `"Pretendard Variable"`).
-   - Hex colors must be quoted (e.g., `"#2e3440"`) so YAML does not treat `#` as a comment.
-3. Compile locally (with [pixi](https://pixi.sh/) or Typst `0.12.0+`):
+### 1. Fork & Customize
+
+1. Fork this repository on GitHub.
+2. Edit your resume content in `src/contents.yaml` (plain text only, no markup).
+3. Replace your portrait at `src/assets/portrait.png` (or set `show_profile_image: false` in `src/config.yaml`).
+4. Customize fonts, icons, and colors in `src/config.yaml`:
+   - `font.family`: `"Pretendard"` (or any font in `src/fonts/`).
+   - `font.icon`: `"phosphor"`, `"fontawesome"`, `"tabler"`, or `"material"`.
+   - `colors`: uncomment a light-theme preset or set your own quoted hex colors (e.g., `"#2e3440"`).
+
+### 2. Compile Locally (with [pixi](https://pixi.sh/) or Typst `0.12.0+`)
 
 ```bash
-# Using pixi
 pixi install
 pixi run build
 
@@ -26,13 +33,13 @@ pixi run build
 To list available bundled font family names:
 
 ```bash
-typst fonts --font-path src/fonts
+pixi run typst fonts --font-path src/fonts --ignore-system-fonts
 ```
 
 ## Automated Releases
 
 - Dry-run check: Every push or pull request to `main` compiles both PDFs to catch syntax or font issues early.
-- Release: Pushing a version tag (`v*`) compiles `resume-en.pdf` and `resume-ko.pdf` and attaches them to a new GitHub Release:
+- Release: Pushing a version tag (`v*`) compiles pdf files and attaches them to a new GitHub Release:
 
 ```bash
 git tag v1.0.0
