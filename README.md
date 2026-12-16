@@ -3,7 +3,7 @@
 English | [한국어](README.ko.md)
 
 [![Build and Release Resume](https://github.com/partrita/resume/actions/workflows/release.yml/badge.svg)](https://github.com/partrita/resume/actions/workflows/release.yml)
-[![Latest Release](https://img.shields.io/github/v/release/partrita/resume)](https://github.com/partrita/resume/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/partrita/typst-resume)](https://github.com/partrita/typst-resume/releases/latest)
 [![Typst](https://img.shields.io/badge/Typst-0.12.0-239dad?logo=typst)](https://typst.app/)
 
 A plain-text YAML-driven resume template built with [Typst](https://typst.app/). Edit your content in separate YAML files, customize fonts and colors in `config.yaml`, and let GitHub Actions compile and publish PDFs on version tags.

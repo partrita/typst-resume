@@ -3,7 +3,7 @@
 [English](README.md) | 한국어
 
 [![Build and Release Resume](https://github.com/partrita/resume/actions/workflows/release.yml/badge.svg)](https://github.com/partrita/resume/actions/workflows/release.yml)
-[![Latest Release](https://img.shields.io/github/v/release/partrita/resume)](https://github.com/partrita/resume/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/partrita/typst-resume)](https://github.com/partrita/typst-resume/releases/latest)
 [![Typst](https://img.shields.io/badge/Typst-0.12.0-239dad?logo=typst)](https://typst.app/)
 
 [Typst](https://typst.app/) 기반의 순수 텍스트 YAML 이력서 템플릿입니다. 한국어와 영문 이력서 내용을 별도의 YAML 파일에 작성하고, `src/config.yaml`에서 폰트와 색상을 설정한 뒤, 버전 태그를 푸시하면 GitHub Actions가 PDF를 자동으로 빌드해 릴리스합니다.
