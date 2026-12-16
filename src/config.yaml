@@ -57,8 +57,9 @@ layout:
   right_width: "30%"
   left:
     - "experience"
-    - "education"
     - "other_experience"
+    - "education"
+    
   right:
     - "skills"
     - "languages"
