@@ -14,7 +14,7 @@ Plain-text YAML-driven resume template built with Typst and managed with Pixi.
 - `src/contents.en.yaml`, `src/contents.ko.yaml`: Plain-text, markup-free resume content files (no `Summary` section rendered).
 - `src/fonts/`: Bundled static font files (`Pretendard-{Regular,Medium,Bold}.otf`, `Font Awesome 6 *.otf`).
 - `src/assets/`: Portrait image (`portrait.png`) and README preview (`demo.png`).
-- `.github/workflows/release.yml`: Dry-run compile on `main` push/PR; compiles `src/contents.*.yaml` and attaches PDFs to GitHub Releases on `v*` tags.
+- `.github/workflows/release.yml`: Dry-run compile on `main` push/PR; compiles every `src/contents*.yaml` (e.g. `src/contents.yaml` and `src/contents.ko.yaml`) and attaches PDFs to GitHub Releases on `v*` tags.
 
 ## Commands
 
