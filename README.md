@@ -8,7 +8,7 @@ English | [한국어](README.ko.md)
 
 A plain-text YAML-driven resume template built with [Typst](https://typst.app/). Edit your content in separate YAML files, customize fonts and colors in `config.yaml`, and let GitHub Actions compile and publish PDFs on version tags.
 
-![Resume Preview](src/assets/demo.png)
+![Resume Preview (v0.1.4 Korean sample)](assets/preview-v014.png)
 
 ## Quick Start
 
