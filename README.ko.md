@@ -4,7 +4,7 @@
 
 [![Build and Release Resume](https://github.com/partrita/resume/actions/workflows/release.yml/badge.svg)](https://github.com/partrita/resume/actions/workflows/release.yml)
 [![Latest Release](https://img.shields.io/github/v/release/partrita/typst-resume)](https://github.com/partrita/typst-resume/releases/latest)
-[![Typst](https://img.shields.io/badge/Typst-0.12.0-239dad?logo=typst)](https://typst.app/)
+[![Typst](https://img.shields.io/badge/Typst-0.15.1-239dad?logo=typst)](https://typst.app/)
 
 [Typst](https://typst.app/) 기반의 순수 텍스트 YAML 이력서 템플릿입니다. 한국어와 영문 이력서 내용을 별도의 YAML 파일에 작성하고, `src/config.yaml`에서 폰트와 색상을 설정한 뒤, 버전 태그를 푸시하면 GitHub Actions가 PDF를 자동으로 빌드해 릴리스합니다.
 
@@ -24,7 +24,7 @@
    - `lines`: `horizontal_dash`와 `vertical_dash`로 수평선/수직선 스타일(`"solid"`, `"dashed"`, `"dotted"`, `"dash-dotted"` 등) 지정.
    - `layout`: `left_width` / `right_width`(기본 `"71%"` / `"29%"`)로 좌우 패널 비율을 조절하고, `left` / `right` 목록으로 섹션 위치와 순서를 변경합니다.
 
-### 2. 로컬 컴파일 ([pixi](https://pixi.sh/) 또는 Typst `0.12.0+` 필요)
+### 2. 로컬 컴파일 ([pixi](https://pixi.sh/) 또는 Typst `0.15.1+` 필요)
 
 ```bash
 # pixi 사용 시
